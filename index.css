@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    background: #1F2937;
+    height: 500px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.infoSpace {
+    width: 550px;
+    height: 285px;
+    background: #6943ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+}
+
+#title {
+    font-family: "Inter", sans-serif;
+    font-weight: 800px;
+    font-size: 28px;
+    font-style: extra-bold;
+    line-height: 38px;
+    letter-spacing: -3%;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+#input-el {
+    font-family: "Inter", sans-serif;
+    font-size: 58px;
+    font-weight: 800;
+    text-align: center;
+    font-style: extra-bold;
+    line-height: 24.39px;
+    color: #ffffff;
+    padding-top: 2px;
+    width: 117px;
+    height: 83px;  
+    border: #b295ff, solid, 2px;
+    background: #6943ff;
+}
+
+#convert-btn {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #3d3d3d;
+    line-height: 24px;
+    border-radius: 5px;
+    height: 42px;
+    width: 117px;
+    background-color: #ffffff;
+    box-shadow: 2px 0px #000000 5%;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.measures {
+    margin-top: 30px;
+}
+
+.card {
+    width: 500px;
+    height: 109px;
+    background: rgb(35,54,75);
+    margin: 20px 25px 10px 25px;
+    color: rgb(164,162,210);
+    display: flexbox;
+    flex-direction: column;
+    align-content: center;
+}
+
+h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    font-style: semi-bold;
+    line-height: 20px;
+    text-align: center;
+    color: #ccc1ff;
+}
+
+h4 {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
